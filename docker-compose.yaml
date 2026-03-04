@@ -1,0 +1,18 @@
+services:
+  site-gerador:
+    image: botinh444/gerador-saudacoes:1.0  # Removi o "site-" daqui
+    container_name: site-gerador
+    ports:
+      - "80:80"
+
+  ms-saudacoes:
+    image: botinh444/ms-saudacoes-aleatorias:1.0
+    container_name: api-saudacoes
+    ports:
+      - "8080:8080"
+
+  ms-pessoas:
+    image: botinh444/ms-pessoas-aleatorias:1.0
+    container_name: api-pessoas
+    ports:
+      - "8000:8000"
